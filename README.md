@@ -210,3 +210,7 @@ Khoá thử phải được ràng buộc cho package `vn.ezcon.ezcon_geo_example
 ## Giấy phép
 
 Mã nguồn SDK theo giấy phép MIT, xem [LICENSE](LICENSE). Dữ liệu bản đồ và API không thuộc giấy phép này: cần khoá EZCON Geo và theo [Điều khoản dịch vụ](https://console-geo.ezcon.vn/terms).
+
+Dữ liệu qua API: khối nhà © Microsoft, Google, Overture Maps Foundation (ODbL 1.0); địa điểm © Overture Maps Foundation (CDLA-Permissive-2.0, một phần Apache-2.0). Bản đồ phải luôn hiện ghi công; `EzconMap` tự làm việc này.
+
+Các gói bên thứ ba SDK dùng giữ giấy phép riêng: `maplibre_gl`, `http`, `meta`, `package_info_plus` (BSD-3-Clause); `clock` (Apache-2.0).
