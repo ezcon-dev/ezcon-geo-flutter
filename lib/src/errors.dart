@@ -65,7 +65,7 @@ class EzconGeoException implements Exception {
   });
 
   /// Maps an HTTP error response to an exception, following
-  /// `sdk/conformance/errors.json`.
+  /// `test/conformance/errors.json`.
   ///
   /// [headers] are matched case-insensitively.
   factory EzconGeoException.fromResponse({

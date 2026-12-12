@@ -1,4 +1,5 @@
-// Runs the cases shared by every EZCON Geo SDK (sdk/conformance/*.json).
+// Runs the cases shared by every EZCON Geo SDK (test/conformance/*.json, copied
+// from the conformance/ folder of https://github.com/ezcon-dev/ezcon-geo-js).
 // The JSON files are read at test time: a change there is picked up without
 // touching this file.
 

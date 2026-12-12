@@ -91,7 +91,7 @@ LatLng latLngFromJson(JsonMap json) =>
 /// maplibre_gl's [LatLng] normalizes longitudes with floating-point arithmetic
 /// (`(lng + 180) % 360 - 180`), so `LatLng(10.29, 105.759).longitude` is
 /// `105.75900000000001`. Rounding removes that noise so the SDK sends
-/// `105.759`, as `sdk/conformance/requests.json` requires.
+/// `105.759`, as `test/conformance/requests.json` requires.
 double roundCoordinate(double value) {
   final rounded = double.parse(value.toStringAsFixed(7));
   return rounded == 0 ? 0.0 : rounded; // no "-0.0"

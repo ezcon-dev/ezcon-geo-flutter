@@ -1,5 +1,5 @@
 /// Formats a distance in metres for Vietnamese UI, following
-/// `sdk/conformance/format.json`:
+/// `test/conformance/format.json`:
 ///
 /// - under 1 km: rounded to 10 m (`850 m`);
 /// - under 10 km: one decimal with a decimal comma, `,0` dropped (`1,2 km`,
@@ -25,7 +25,7 @@ String formatDistance(num meters) {
 }
 
 /// Formats a duration in seconds for Vietnamese UI, following
-/// `sdk/conformance/format.json`:
+/// `test/conformance/format.json`:
 ///
 /// - under 60 s: `dưới 1 phút`;
 /// - under 1 hour: rounded minutes (`2 phút`);

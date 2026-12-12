@@ -4,10 +4,11 @@ import 'dart:io';
 import 'package:ezcon_geo/ezcon_geo.dart';
 import 'package:http/http.dart' as http;
 
-/// Loads `sdk/conformance/<name>` (shared by all EZCON Geo SDKs).
+/// Loads `test/conformance/<name>`: a copy of the `conformance/` folder of
+/// https://github.com/ezcon-dev/ezcon-geo-js (shared by all EZCON Geo SDKs).
 /// `flutter test` runs with the package root as working directory.
 Map<String, dynamic> loadConformance(String name) {
-  final file = File('../../conformance/$name');
+  final file = File('test/conformance/$name');
   if (!file.existsSync()) {
     throw StateError('Conformance file not found: ${file.absolute.path}');
   }
@@ -77,7 +78,7 @@ final sampleReverse = {
 };
 
 /// Encodes (10.2918,105.759) → (10.2921,105.76025) → (10.29,105.761)
-/// (from sdk/conformance/polyline.json).
+/// (from test/conformance/polyline.json).
 const sampleRoute = {
   'route': {
     'distance_m': 1234.5,

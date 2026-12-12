@@ -195,7 +195,7 @@ SDK không gửi telemetry, không thu thập gì ngoài nội dung của chính
 flutter pub get
 dart format --set-exit-if-changed .
 flutter analyze
-flutter test --concurrency=2   # gồm các ca chung ở sdk/conformance/*.json
+flutter test --concurrency=2   # gồm các ca chung ở test/conformance/*.json (chép từ repo ezcon-geo-js)
 ```
 
 App ví dụ:
