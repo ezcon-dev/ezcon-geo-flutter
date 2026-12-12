@@ -1,0 +1,23 @@
+name: ezcon_geo_example
+description: "Ví dụ dùng SDK Flutter ezcon_geo: lấy khoá từ server, gợi ý, chi tiết địa điểm, chỉ đường trên bản đồ."
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+  flutter: ">=3.44.0"
+
+dependencies:
+  ezcon_geo:
+    path: ../
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

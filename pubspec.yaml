@@ -1,0 +1,36 @@
+name: ezcon_geo
+description: >-
+  Flutter SDK for EZCON Geo, a map, search and routing API for Vietnam:
+  autocomplete, place details, reverse geocoding, routing, matrix and
+  MapLibre vector maps.
+version: 1.0.0
+homepage: https://geo.ezcon.vn
+repository: https://github.com/ezcon-dev/ezcon-geo-flutter
+issue_tracker: https://github.com/ezcon-dev/ezcon-geo-flutter/issues
+
+topics:
+  - maps
+  - geocoding
+  - routing
+  - vietnam
+
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+  flutter: ">=3.44.0"
+
+dependencies:
+  clock: ^1.1.2
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+  maplibre_gl: ^0.28.1
+  meta: ^1.15.0
+  package_info_plus: ^10.2.2
+
+dev_dependencies:
+  fake_async: ^1.3.3
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  # Test only: fake of MapLibreGlobalPlatform (offline API), not re-exported by maplibre_gl.
+  maplibre_gl_platform_interface: ^0.28.1
